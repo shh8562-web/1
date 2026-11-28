@@ -1,0 +1,217 @@
+name,mode,h,mkt,per,N,avg,win
+(기준) 매일 매수,close,1,KR,test,47871,-0.163,43.133
+(기준) 매일 매수,close,1,KR,train,48294,-0.160,43.272
+(기준) 매일 매수,close,1,US,test,49200,0.004,50.096
+(기준) 매일 매수,close,1,US,train,51360,0.062,51.970
+(기준) 매일 매수,close,2,KR,test,47831,-0.081,45.573
+(기준) 매일 매수,close,2,KR,train,48294,-0.070,45.716
+(기준) 매일 매수,close,2,US,test,49160,0.056,51.705
+(기준) 매일 매수,close,2,US,train,51360,0.170,54.531
+(기준) 매일 매수,close,3,KR,test,47791,-0.002,46.446
+(기준) 매일 매수,close,3,KR,train,48294,0.022,46.919
+(기준) 매일 매수,close,3,US,test,49120,0.109,51.920
+(기준) 매일 매수,close,3,US,train,51360,0.280,55.771
+(기준) 매일 매수,open,1,KR,test,47871,-0.271,41.244
+(기준) 매일 매수,open,1,KR,train,48294,-0.250,41.254
+(기준) 매일 매수,open,1,US,test,49200,-0.025,49.705
+(기준) 매일 매수,open,1,US,train,51360,-0.027,49.587
+(기준) 매일 매수,open,2,KR,test,47831,-0.189,44.321
+(기준) 매일 매수,open,2,KR,train,48294,-0.162,44.451
+(기준) 매일 매수,open,2,US,test,49160,0.027,51.286
+(기준) 매일 매수,open,2,US,train,51360,0.083,52.331
+(기준) 매일 매수,open,3,KR,test,47791,-0.106,45.866
+(기준) 매일 매수,open,3,KR,train,48294,-0.070,46.256
+(기준) 매일 매수,open,3,US,test,49120,0.079,51.372
+(기준) 매일 매수,open,3,US,train,51360,0.190,54.280
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,1,KR,test,736,0.344,50.000
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,1,KR,train,743,0.503,57.604
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,1,US,test,762,0.093,49.213
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,1,US,train,694,0.252,58.501
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,2,KR,test,736,0.582,53.125
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,2,KR,train,743,0.416,52.086
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,2,US,test,762,0.314,54.068
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,2,US,train,694,0.396,59.798
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,3,KR,test,736,0.429,51.766
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,3,KR,train,743,0.545,53.163
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,3,US,test,762,0.355,52.493
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,close,3,US,train,694,0.324,57.349
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,1,KR,test,736,-0.072,46.467
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,1,KR,train,743,0.432,53.028
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,1,US,test,762,-0.033,47.375
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,1,US,train,694,0.205,53.602
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,2,KR,test,736,0.168,48.913
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,2,KR,train,743,0.335,52.759
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,2,US,test,762,0.187,51.050
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,2,US,train,694,0.358,56.628
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,3,KR,test,736,0.022,47.418
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,3,KR,train,743,0.452,53.163
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,3,US,test,762,0.229,51.837
+A. 상승추세 눌림목: MA20>MA60 + RSI(2)<5 + IBS<0.2,open,3,US,train,694,0.284,54.755
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,1,KR,test,279,0.295,47.312
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,1,KR,train,302,0.845,63.576
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,1,US,test,297,0.117,52.862
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,1,US,train,354,0.308,60.452
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,2,KR,test,279,0.561,56.272
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,2,KR,train,302,0.624,53.642
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,2,US,test,297,0.375,55.219
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,2,US,train,354,0.352,59.322
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,3,KR,test,279,0.617,53.047
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,3,KR,train,302,0.913,51.987
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,3,US,test,297,0.447,52.525
+B. 구름 위 + RSI(2)<5 + IBS<0.2,close,3,US,train,354,0.122,55.367
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,1,KR,test,279,-0.000,46.595
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,1,KR,train,302,0.760,57.285
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,1,US,test,297,-0.069,48.485
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,1,US,train,354,0.238,55.367
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,2,KR,test,279,0.273,49.821
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,2,KR,train,302,0.532,53.642
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,2,US,test,297,0.187,52.525
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,2,US,train,354,0.288,55.367
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,3,KR,test,279,0.335,48.387
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,3,KR,train,302,0.822,50.331
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,3,US,test,297,0.257,49.832
+B. 구름 위 + RSI(2)<5 + IBS<0.2,open,3,US,train,354,0.057,51.130
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,1,KR,test,1399,0.059,50.036
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,1,KR,train,1453,0.286,50.447
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,1,US,test,1537,0.074,52.375
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,1,US,train,1767,0.081,52.632
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,2,KR,test,1399,0.393,48.964
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,2,KR,train,1453,0.379,49.897
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,2,US,test,1535,0.242,53.550
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,2,US,train,1767,0.220,54.443
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,3,KR,test,1399,0.446,49.392
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,3,KR,train,1453,0.586,49.759
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,3,US,test,1535,0.369,55.114
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,close,3,US,train,1767,0.315,56.933
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,1,KR,test,1399,-0.053,47.820
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,1,KR,train,1453,0.132,46.869
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,1,US,test,1537,-0.023,50.683
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,1,US,train,1767,0.021,51.669
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,2,KR,test,1399,0.287,47.391
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,2,KR,train,1453,0.223,47.626
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,2,US,test,1535,0.143,52.964
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,2,US,train,1767,0.161,54.669
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,3,KR,test,1399,0.349,48.249
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,3,KR,train,1453,0.429,48.658
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,3,US,test,1535,0.271,53.681
+C. ADX>25&+DI>-DI + IBS<0.2 + CMF>0,open,3,US,train,1767,0.256,56.593
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,1,KR,test,808,0.292,51.238
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,1,KR,train,812,0.646,58.374
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,1,US,test,910,0.124,50.549
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,1,US,train,926,0.362,60.043
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,2,KR,test,808,0.542,52.847
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,2,KR,train,812,0.428,51.601
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,2,US,test,910,0.321,53.956
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,2,US,train,926,0.328,58.531
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,3,KR,test,808,0.252,50.619
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,3,KR,train,812,0.608,54.187
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,3,US,test,910,0.401,53.956
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,close,3,US,train,926,0.344,57.127
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,1,KR,test,808,-0.224,45.297
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,1,KR,train,812,0.560,55.049
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,1,US,test,910,-0.025,49.121
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,1,US,train,926,0.235,56.695
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,2,KR,test,808,0.047,45.545
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,2,KR,train,812,0.329,51.970
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,2,US,test,910,0.174,51.429
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,2,US,train,926,0.208,53.996
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,3,KR,test,808,-0.224,46.411
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,3,KR,train,812,0.498,53.079
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,3,US,test,910,0.255,53.187
+D. MA20>MA60 + ConnorsRSI<15 + IBS<0.2,open,3,US,train,926,0.223,54.860
+E. RSI(14)<30 단독,close,1,KR,test,1471,0.302,51.122
+E. RSI(14)<30 단독,close,1,KR,train,1892,-0.278,46.670
+E. RSI(14)<30 단독,close,1,US,test,1723,0.300,52.931
+E. RSI(14)<30 단독,close,1,US,train,1029,0.582,55.977
+E. RSI(14)<30 단독,close,2,KR,test,1469,0.630,53.574
+E. RSI(14)<30 단독,close,2,KR,train,1892,-0.134,49.419
+E. RSI(14)<30 단독,close,2,US,test,1723,0.475,54.962
+E. RSI(14)<30 단독,close,2,US,train,1029,0.386,57.629
+E. RSI(14)<30 단독,close,3,KR,test,1465,0.942,55.700
+E. RSI(14)<30 단독,close,3,KR,train,1892,0.091,53.647
+E. RSI(14)<30 단독,close,3,US,test,1723,0.696,55.891
+E. RSI(14)<30 단독,close,3,US,train,1029,0.691,58.309
+E. RSI(14)<30 단독,open,1,KR,test,1471,0.148,48.674
+E. RSI(14)<30 단독,open,1,KR,train,1892,-0.111,47.833
+E. RSI(14)<30 단독,open,1,US,test,1723,0.166,50.551
+E. RSI(14)<30 단독,open,1,US,train,1029,0.376,54.227
+E. RSI(14)<30 단독,open,2,KR,test,1469,0.474,53.710
+E. RSI(14)<30 단독,open,2,KR,train,1892,0.027,50.423
+E. RSI(14)<30 단독,open,2,US,test,1723,0.336,53.569
+E. RSI(14)<30 단독,open,2,US,train,1029,0.216,52.770
+E. RSI(14)<30 단독,open,3,KR,test,1465,0.792,55.222
+E. RSI(14)<30 단독,open,3,KR,train,1892,0.242,53.964
+E. RSI(14)<30 단독,open,3,US,test,1723,0.565,54.034
+E. RSI(14)<30 단독,open,3,US,train,1029,0.490,58.115
+F. 켈트너 하단 이탈 단독,close,1,KR,test,2804,0.249,50.071
+F. 켈트너 하단 이탈 단독,close,1,KR,train,2875,-0.211,46.574
+F. 켈트너 하단 이탈 단독,close,1,US,test,3524,0.155,50.709
+F. 켈트너 하단 이탈 단독,close,1,US,train,2363,0.359,55.650
+F. 켈트너 하단 이탈 단독,close,2,KR,test,2801,0.549,52.338
+F. 켈트너 하단 이탈 단독,close,2,KR,train,2875,-0.065,48.904
+F. 켈트너 하단 이탈 단독,close,2,US,test,3523,0.314,53.676
+F. 켈트너 하단 이탈 단독,close,2,US,train,2363,0.257,55.734
+F. 켈트너 하단 이탈 단독,close,3,KR,test,2794,0.813,54.474
+F. 켈트너 하단 이탈 단독,close,3,KR,train,2875,0.126,52.974
+F. 켈트너 하단 이탈 단독,close,3,US,test,3521,0.416,53.309
+F. 켈트너 하단 이탈 단독,close,3,US,train,2363,0.351,56.538
+F. 켈트너 하단 이탈 단독,open,1,KR,test,2804,0.064,47.646
+F. 켈트너 하단 이탈 단독,open,1,KR,train,2875,-0.094,47.026
+F. 켈트너 하단 이탈 단독,open,1,US,test,3524,0.042,48.780
+F. 켈트너 하단 이탈 단독,open,1,US,train,2363,0.260,53.618
+F. 켈트너 하단 이탈 단독,open,2,KR,test,2801,0.369,51.410
+F. 켈트너 하단 이탈 단독,open,2,KR,train,2875,0.048,49.809
+F. 켈트너 하단 이탈 단독,open,2,US,test,3523,0.200,51.888
+F. 켈트너 하단 이탈 단독,open,2,US,train,2363,0.192,52.603
+F. 켈트너 하단 이탈 단독,open,3,KR,test,2794,0.646,53.364
+F. 켈트너 하단 이탈 단독,open,3,KR,train,2875,0.233,53.426
+F. 켈트너 하단 이탈 단독,open,3,US,test,3521,0.305,51.406
+F. 켈트너 하단 이탈 단독,open,3,US,train,2363,0.253,54.719
+X. 20일 신고가 돌파(추세추종 대표),close,1,KR,test,2808,-0.045,42.023
+X. 20일 신고가 돌파(추세추종 대표),close,1,KR,train,2873,0.043,45.144
+X. 20일 신고가 돌파(추세추종 대표),close,1,US,test,4122,0.009,48.738
+X. 20일 신고가 돌파(추세추종 대표),close,1,US,train,5256,0.018,49.543
+X. 20일 신고가 돌파(추세추종 대표),close,2,KR,test,2808,0.128,45.655
+X. 20일 신고가 돌파(추세추종 대표),close,2,KR,train,2873,0.207,47.442
+X. 20일 신고가 돌파(추세추종 대표),close,2,US,test,4121,0.070,51.759
+X. 20일 신고가 돌파(추세추종 대표),close,2,US,train,5256,0.086,52.074
+X. 20일 신고가 돌파(추세추종 대표),close,3,KR,test,2807,0.149,45.778
+X. 20일 신고가 돌파(추세추종 대표),close,3,KR,train,2873,0.429,48.242
+X. 20일 신고가 돌파(추세추종 대표),close,3,US,test,4120,0.120,51.456
+X. 20일 신고가 돌파(추세추종 대표),close,3,US,train,5256,0.147,53.177
+X. 20일 신고가 돌파(추세추종 대표),open,1,KR,test,2808,-0.336,40.100
+X. 20일 신고가 돌파(추세추종 대표),open,1,KR,train,2873,-0.264,40.550
+X. 20일 신고가 돌파(추세추종 대표),open,1,US,test,4122,-0.042,48.496
+X. 20일 신고가 돌파(추세추종 대표),open,1,US,train,5256,-0.095,47.603
+X. 20일 신고가 돌파(추세추종 대표),open,2,KR,test,2808,-0.167,43.803
+X. 20일 신고가 돌파(추세추종 대표),open,2,KR,train,2873,-0.104,44.692
+X. 20일 신고가 돌파(추세추종 대표),open,2,US,test,4121,0.018,50.740
+X. 20일 신고가 돌파(추세추종 대표),open,2,US,train,5256,-0.027,50.323
+X. 20일 신고가 돌파(추세추종 대표),open,3,KR,test,2807,-0.146,45.636
+X. 20일 신고가 돌파(추세추종 대표),open,3,KR,train,2873,0.120,45.701
+X. 20일 신고가 돌파(추세추종 대표),open,3,US,test,4120,0.068,51.092
+X. 20일 신고가 돌파(추세추종 대표),open,3,US,train,5256,0.034,51.712
+X. MACD 골든크로스,close,1,KR,test,1907,-0.137,42.370
+X. MACD 골든크로스,close,1,KR,train,1901,-0.153,40.558
+X. MACD 골든크로스,close,1,US,test,1921,0.005,51.119
+X. MACD 골든크로스,close,1,US,train,2061,0.048,52.596
+X. MACD 골든크로스,close,2,KR,test,1906,-0.094,45.173
+X. MACD 골든크로스,close,2,KR,train,1901,0.042,46.870
+X. MACD 골든크로스,close,2,US,test,1918,0.076,52.815
+X. MACD 골든크로스,close,2,US,train,2061,0.222,55.361
+X. MACD 골든크로스,close,3,KR,test,1903,-0.047,44.982
+X. MACD 골든크로스,close,3,KR,train,1901,0.128,47.028
+X. MACD 골든크로스,close,3,US,test,1916,0.030,52.035
+X. MACD 골든크로스,close,3,US,train,2061,0.319,56.866
+X. MACD 골든크로스,open,1,KR,test,1907,-0.277,40.640
+X. MACD 골든크로스,open,1,KR,train,1901,-0.322,38.769
+X. MACD 골든크로스,open,1,US,test,1921,-0.022,49.714
+X. MACD 골든크로스,open,1,US,train,2061,-0.068,47.404
+X. MACD 골든크로스,open,2,KR,test,1906,-0.233,44.124
+X. MACD 골든크로스,open,2,KR,train,1901,-0.130,44.924
+X. MACD 골든크로스,open,2,US,test,1918,0.050,52.607
+X. MACD 골든크로스,open,2,US,train,2061,0.107,52.159
+X. MACD 골든크로스,open,3,KR,test,1903,-0.183,45.770
+X. MACD 골든크로스,open,3,KR,train,1901,-0.046,46.028
+X. MACD 골든크로스,open,3,US,test,1916,0.001,51.722
+X. MACD 골든크로스,open,3,US,train,2061,0.203,55.070
