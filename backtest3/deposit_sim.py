@@ -1,23 +1,27 @@
 """매년 1월 1,000만 원 추가 입금: 전략(KODEX 200 / KODEX 레버리지) vs 그냥 보유(KODEX 200 / 레버리지)"""
 import pandas as pd, numpy as np, warnings; warnings.filterwarnings("ignore")
 from us_kospi import build
-FEE=0.00025; DRAG=0.039
+FEE=0.00025
 X=build(); ld=lambda s: pd.read_csv(f"data/{s}.csv",index_col=0,parse_dates=True).sort_index()
 k=ld("KOSPI").close; ma=k.rolling(40).mean()
 on=(k>ma).reindex(X.index).shift().fillna(False).astype(bool)
 r200=(X.e_close/X.e_prev-1).fillna(0); i200=X.e_intra/100
-# 레버리지: 2010-02-22 이전 합성, 이후 실제
+# 레버리지: 상장(2010-02-22) 전에는 KODEX 200에 투자, 상장일 종가에 보유분을 전부 레버리지로 전환
 L=ld("122630"); L=L[L.open>0]; start=L.index[0]
-lr_syn=2*r200-DRAG/252; li_syn=(1+lr_syn)/(1+2*X.e_gap/100)-1
 lr_act=(L.close/L.close.shift()-1).reindex(X.index); li_act=(L.close/L.open-1).reindex(X.index)
 act=(X.index>start)
-rlev=pd.Series(np.where(act,lr_act,lr_syn),index=X.index).fillna(0); ilev=pd.Series(np.where(act,li_act,li_syn),index=X.index).fillna(0)
+rlev=pd.Series(np.where(act,lr_act,r200),index=X.index).fillna(0); ilev=pd.Series(np.where(act,li_act,i200),index=X.index).fillna(0)
+SWITCH=start
 sig=((X.e_gap-0.51*X.SP)>=1.0)|((X.SP<=-1)&(X.e_gap<0))
 sw=(on!=on.shift()).fillna(False).astype(float)*FEE   # 추세 전환 시 편도 수수료
 def strat(rh,ri):
     dt=np.where(sig,ri-2*FEE,0.0)
     return pd.Series(np.where(on,rh,dt),index=X.index)-sw
-R=pd.DataFrame({"전략_KODEX200":strat(r200,i200),"전략_레버리지":strat(rlev,ilev),"보유_KODEX200":r200,"보유_레버리지":rlev})
+sl=strat(rlev,ilev); hl=rlev.copy()
+nxt=X.index[X.index.get_loc(SWITCH)+1]
+if on.loc[nxt]: sl.loc[SWITCH]-=2*FEE      # 전환일 종가: KODEX 200 매도 + 레버리지 매수 수수료
+hl.loc[SWITCH]-=2*FEE
+R=pd.DataFrame({"전략_KODEX200":strat(r200,i200),"전략_레버리지":sl,"보유_KODEX200":r200,"보유_레버리지":hl})
 R.iloc[0]=0.0  # 시작일(입금일) 수익 없음
 ON=pd.DataFrame({"전략_KODEX200":on,"전략_레버리지":on,"보유_KODEX200":True,"보유_레버리지":True},index=X.index)
 yrs=X.index.year; dep=pd.Series(yrs,index=X.index); first_jan=(X.index.month==1)&(dep!=dep.shift())
